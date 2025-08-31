@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\programming sandbox\\TaskManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7953624E-23BF-4C80-9078-A596385E2233}|Solution Items{7953624E-23BF-4C80-9078-A596385E2233}|C:\\programming sandbox\\TaskManager\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7953624E-23BF-4C80-9078-A596385E2233}|Solution Items{7953624E-23BF-4C80-9078-A596385E2233}|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{AE741DD8-40DC-419A-918F-55C01BABD4BD}|TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj|c:\\programming sandbox\\taskmanager\\taskmanager.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{AE741DD8-40DC-419A-918F-55C01BABD4BD}|TaskManager.Infrastructure\\TaskManager.Infrastructure.csproj|solutionrelative:taskmanager.infrastructure\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -42,11 +46,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\programming sandbox\\TaskManager\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-31T19:18:08.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "TaskRepository.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.Infrastructure\\Repositories\\TaskRepository.cs",
               "RelativeDocumentMoniker": "TaskManager.Infrastructure\\Repositories\\TaskRepository.cs",
@@ -59,7 +80,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "ITaskRepository.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.Domain\\Interfaces\\ITaskRepository.cs",
               "RelativeDocumentMoniker": "TaskManager.Domain\\Interfaces\\ITaskRepository.cs",
@@ -67,12 +88,11 @@
               "RelativeToolTip": "TaskManager.Domain\\Interfaces\\ITaskRepository.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAuAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:51:18.852Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:51:18.852Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.API\\Program.cs",
               "RelativeDocumentMoniker": "TaskManager.API\\Program.cs",
@@ -80,12 +100,11 @@
               "RelativeToolTip": "TaskManager.API\\Program.cs",
               "ViewState": "AQIAAAMAAAAAAAAAAAAAABoAAABCAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:46:38.311Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:46:38.311Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.API\\appsettings.json",
               "RelativeDocumentMoniker": "TaskManager.API\\appsettings.json",
@@ -93,12 +112,11 @@
               "RelativeToolTip": "TaskManager.API\\appsettings.json",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-08-31T18:46:12.367Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:46:12.367Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "TaskController.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.API\\Controllers\\TaskController.cs",
               "RelativeDocumentMoniker": "TaskManager.API\\Controllers\\TaskController.cs",
@@ -106,12 +124,11 @@
               "RelativeToolTip": "TaskManager.API\\Controllers\\TaskController.cs",
               "ViewState": "AQIAAAUAAAAAAAAAAAAgwB4AAABqAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:41:32.334Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:41:32.334Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "TaskService.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.Application\\Services\\TaskService.cs",
               "RelativeDocumentMoniker": "TaskManager.Application\\Services\\TaskService.cs",
@@ -119,12 +136,11 @@
               "RelativeToolTip": "TaskManager.Application\\Services\\TaskService.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAEIAAAAYAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:26:00.69Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:26:00.69Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TaskUpdateDto.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.Application\\DTOs\\TaskUpdateDto.cs",
               "RelativeDocumentMoniker": "TaskManager.Application\\DTOs\\TaskUpdateDto.cs",
@@ -132,12 +148,11 @@
               "RelativeToolTip": "TaskManager.Application\\DTOs\\TaskUpdateDto.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAALAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:25:16.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-31T18:25:16.815Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "Status.cs",
               "DocumentMoniker": "C:\\programming sandbox\\TaskManager\\TaskManager.Domain\\Models\\Status.cs",
               "RelativeDocumentMoniker": "TaskManager.Domain\\Models\\Status.cs",
@@ -145,17 +160,12 @@
               "RelativeToolTip": "TaskManager.Domain\\Models\\Status.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-31T18:24:58.494Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+              "WhenOpened": "2025-08-31T18:24:58.494Z"
             }
           ]
         },
         {
-          "DockedWidth": 181,
+          "DockedWidth": 196,
           "SelectedChildIndex": -1,
           "Children": [
             {
@@ -181,7 +191,7 @@
           ]
         },
         {
-          "DockedWidth": 200,
+          "DockedWidth": 226,
           "SelectedChildIndex": -1,
           "Children": [
             {
