@@ -1,0 +1,18 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using TaskManager.Domain.Models;
+
+namespace TaskManager.Application.DTOs
+{
+    public class TaskCreateDto
+    {
+        public string Title { get; set; } = null!;
+        public string? Description { get; set; }
+        public DateTime? DueDate { get; set; }
+        public Status Status { get; set; } = Domain.Models.Status.Pending;
+        public Priority Priority { get; set; } = Priority.Medium;
+    }
+}

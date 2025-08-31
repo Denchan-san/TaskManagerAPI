@@ -1,0 +1,15 @@
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfoInputs.cache
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.AssemblyInfo.cs
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.CoreCompileInputs.cache
+C:\programming sandbox\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.deps.json
+C:\programming sandbox\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.dll
+C:\programming sandbox\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Application.pdb
+C:\programming sandbox\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Domain.dll
+C:\programming sandbox\TaskManager\TaskManager.Application\bin\Debug\net8.0\TaskManager.Domain.pdb
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.csproj.AssemblyReference.cache
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskMana.898BD9DB.Up2Date
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.dll
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\refint\TaskManager.Application.dll
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\TaskManager.Application.pdb
+C:\programming sandbox\TaskManager\TaskManager.Application\obj\Debug\net8.0\ref\TaskManager.Application.dll

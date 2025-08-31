@@ -1,0 +1,12 @@
+C:\programming sandbox\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.deps.json
+C:\programming sandbox\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.dll
+C:\programming sandbox\TaskManager\TaskManager.Domain\bin\Debug\net8.0\TaskManager.Domain.pdb
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.csproj.AssemblyReference.cache
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.AssemblyInfoInputs.cache
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.AssemblyInfo.cs
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.csproj.CoreCompileInputs.cache
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.dll
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\refint\TaskManager.Domain.dll
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\TaskManager.Domain.pdb
+C:\programming sandbox\TaskManager\TaskManager.Domain\obj\Debug\net8.0\ref\TaskManager.Domain.dll
